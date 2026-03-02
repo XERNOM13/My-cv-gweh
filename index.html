@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CV Wahyudi</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Tombol Print & Dark Mode (Fungsionalitas JS) -->
+    <div class="controls">
+        <button id="navbar-toggle" aria-label="Toggle Navbar">
+            <i class="fas fa-bars"></i>
+        </button>
+        <button id="theme-toggle" aria-label="Ganti Tema">
+            <i class="fas fa-moon"></i>
+        </button>
+        <button onclick="window.print()" class="print-btn">
+            <i class="fas fa-print"></i> Cetak PDF
+        </button>
+    </div>
+
+    <!-- Navbar Navigasi -->
+    <nav id="navbar" class="navbar hidden">
+        <a href="#tentang-saya">About me</a>
+        <a href="#pendidikan">Education</a>
+        <a href="#keahlian">Skills</a>
+        <a href="#portofolio">Portofolio</a>
+    </nav>
+
+    <div class="container">
+        <!-- Header / Profil -->
+        <header class="profile-header">
+            <div class="profile-img-container">
+                <img src="https://i.ebayimg.com/images/g/jjQAAOSwBXxk5NWo/s-l1600.webp" alt="Foto Profil Wahyudi" class="profile-img">
+            </div>
+            <h1 class="name">Wahyudi</h1>
+            <p class="job-title">Full Stack Developer / Designer</p>
+            
+            <div class="contact-info">
+                <a href="#"><i class="fas fa-envelope"></i>Celiboy189@gmail.com</a>
+                <a href="#"><i class="fas fa-phone"></i> +62 851 4369 8348</a>
+                <a href="#"><i class="fas fa-map-marker-alt"></i> Kendari, Indonesia</a>
+
+            </div>
+        </header>
+
+        <!-- Main Content -->
+        <main>
+            <!-- Bagian Deskripsi Diri -->
+            <section id="tentang-saya" class="card">
+                <h2 class="section-title">About Me</h2>
+                <p class="text-content">
+                A Computer Science graduate from Halu Oleo University with a deep passion for emerging technologies and digital innovation. I thrive on exploring new tech
+                    stacks and sharing creative ideas to solve complex problems. A dedicated team player who believes that the best solutions are born through seamless collaboration 
+                    and open communication</p>
+            </section>
+
+
+            <!-- Bagian Pendidikan -->
+            <section id="pendidikan" class="card">
+                <h2 class="section-title">Pendidikan</h2>
+                <div class="experience-item">
+                    <div class="date">2024-2028</div>
+                    <div class="details">
+                        <h3>S1 Computer Science</h3>
+                        <h4>Universitas Negeri Halu Oleo</h4>
+                        <p class="text-content">
+                            Computer Science graduate with a concentration in Information Systems and Computer Networking. Graduated with
+                            a GPA of 3.5/4.0 and awarded the Cumlaude distinction for academic excellence
+                        </p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Bagian Keahlian -->
+            <section id="keahlian" class="card">
+                <h2 class="section-title">Keahlian</h2>
+                <ul class="skills-grid">
+                    <li class="skill-tag">HTML & CSS</li>
+                    <li class="skill-tag">JavaScript</li>
+                    <li class="skill-tag">React.js</li>
+                    <li class="skill-tag">Node.js</li>
+                    <li class="skill-tag">UI/UX Design</li>
+                    <li class="skill-tag">Python</li>
+                    <li class="skill-tag">Git</li>
+                    <li class="skill-tag">SQL</li>
+                    <li class="skill-tag">Java</li>
+                    <li class="skill-tag">Laravel</li>
+                </ul>
+            </section>
+
+            <!-- Bagian Portofolio -->
+            <section id="portofolio" class="card">
+                <h2 class="section-title">Portofolio</h2>
+                <p class="text-content">
+                This is all my mini-project
+                </p>
+                <!-- Placeholder untuk item portofolio -->
+                <div class="portfolio-grid">
+                    <div class="portfolio-item">
+                        <h3>Game Joki landing page</h3>
+                        <p>This web is landing page for game joki or game service [unfinished]</p>
+                        <a href="https://xernom13.github.io/joki-test/" target="_blank">Lihat Proyek →</a>
+                    </div>
+                    <div class="portfolio-item">
+                        <h3>Multifunction web</h3>
+                        <p>Multifunction Website that can convert your file and predict your GPA score on college [unfinished]</p>
+                        <a href="https://xernom13.github.io/multi-app/" target="_blank">Lihat Proyek →</a>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <p>&copy; 2026 Wahyudi. Nothing Is True,Everything is Permitted</p>
+        </footer>
+    </div>
+
+    <!-- Menghubungkan JS -->
+    <script src="script.js"></script>
+</body>
+</html>
