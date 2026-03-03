@@ -261,6 +261,45 @@ button:hover {
     margin-top: 20px;
 }
 
+/* --- CONTACT FORM --- */
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.contact-form label {
+    font-weight: 600;
+    color: var(--text-secondary);
+}
+
+.contact-form input,
+.contact-form textarea {
+    padding: 10px;
+    border: 1px solid var(--border-color);
+    border-radius: 6px;
+    font-size: 0.95rem;
+    width: 100%;
+    resize: vertical;
+}
+
+.contact-form button {
+    align-self: flex-start;
+    background-color: var(--accent-color);
+    border: none;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.contact-form button:hover {
+    background-color: darken(var(--accent-color), 10%);
+}
+
 .portfolio-item {
     background-color: var(--bg-body);
     border: 1px solid var(--border-color);
